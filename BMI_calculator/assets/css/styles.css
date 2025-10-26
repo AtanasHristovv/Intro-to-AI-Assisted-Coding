@@ -1,0 +1,58 @@
+*{box-sizing:border-box;font-family:Segoe UI, Roboto, Arial, sans-serif}
+body{background:linear-gradient(180deg,#f3f7fb,#ffffff);margin:0;padding:24px;color:#0b2545}
+.container{max-width:720px;margin:0 auto;background:#fff;border-radius:12px;padding:24px;box-shadow:0 6px 20px rgba(11,37,69,0.08)}
+h1{text-align:center;margin-top:0}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;align-items:end}
+.row{display:flex;flex-direction:column}
+.row label{font-size:0.9rem;color:#334155;margin-bottom:6px}
+.row input[type=number]{padding:10px;border:1px solid #cbd5e1;border-radius:8px}
+.radio-group{grid-column:span 2;display:flex;gap:12px;align-items:center;border:none;padding:0;margin:0}
+.radio-group legend{display:none}
+.buttons{grid-column:span 2;display:flex;gap:12px}
+button{padding:10px 16px;border-radius:8px;border:none;cursor:pointer}
+#calculate{background:#0369a1;color:white}
+#reset{background:#e2e8f0}
+.result{margin-top:18px;padding:14px;border-radius:10px;border:1px dashed #cbd5e1}
+.hidden{display:none}
+.summary{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.bmi-value{font-size:1.4rem}
+.bmi-category{padding:6px 10px;border-radius:20px;font-weight:600}
+.scale{margin-top:12px}
+.scale-labels{display:flex;justify-content:space-between;font-size:0.85rem;color:#475569;margin-bottom:8px}
+.gauge{display:flex;justify-content:center;padding:6px 0}
+.gauge-svg{width:100%;max-width:420px;height:170px;overflow:visible}
+.arc{fill:none;stroke-width:14;stroke-linecap:round}
+.arc-bg{stroke:#e6eef6}
+.arc-under{stroke:#60a5fa}
+.arc-normal{stroke:#34d399}
+.arc-over{stroke:#fb923c}
+.arc-obese{stroke:#f87171}
+.tick{font-size:0.75rem;fill:#334155}
+
+.scale-numbers{display:none}
+
+/* needle */
+/* needle transitions and glow */
+#gauge-needle{transition:transform 700ms cubic-bezier(.2,.9,.2,1), stroke 300ms}
+#gauge-needle-glow{transition:opacity 300ms, stroke 300ms}
+#gauge-needle-group { transform-origin: 100px 100px; }
+#gauge-needle-group circle{opacity:0.99; transition:fill 300ms}
+
+/* subtle outer glow when in normal/healthy range */
+.gauge-glow-normal #gauge-needle-glow{opacity:0.26}
+.gauge-glow-normal #gauge-pivot{filter:drop-shadow(0 3px 6px rgba(16,185,129,0.18))}
+
+.gauge-glow-danger #gauge-needle-glow{opacity:0.18}
+
+.selftest-results{margin-top:10px;font-size:0.9rem;color:#0b2545}
+.selftest-results .pass{color:#065f46}
+.selftest-results .fail{color:#7f1d1d}
+.advice{margin-top:10px;color:#0f172a}
+
+/* category colors */
+.underweight{background:#60a5fa;color:#08306b}
+.normal{background:#34d399;color:#064e3b}
+overweight{background:#fb923c;color:#7c2d12}
+.obesity{background:#f87171;color:#7f1d1d}
+
+@media (max-width:520px){.form{grid-template-columns:1fr}.radio-group{grid-column:span 1}.buttons{grid-column:span 1;flex-direction:column}}

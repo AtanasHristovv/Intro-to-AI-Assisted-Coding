@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bathroom Tile Calculator</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1>Bathroom Tile Calculator</h1>
+        <p class="lead">Enter dimensions in millimeters — get tile counts + a blueprint visualization.</p>
+      </header>
+
+      <main class="container">
+        <section class="panel inputs">
+          <h2>Inputs</h2>
+
+          <form id="calcForm">
+            <div class="group">
+              <h3>Floor</h3>
+              <label>Floor width (mm)
+                <input type="number" id="floorWidth" required min="100" value="3000" />
+              </label>
+              <label>Floor length (mm)
+                <input type="number" id="floorLength" required min="100" value="2500" />
+              </label>
+              <label>Tile width (mm)
+                <input type="number" id="floorTileW" required min="10" value="300" />
+              </label>
+              <label>Tile length (mm)
+                <input type="number" id="floorTileL" required min="10" value="300" />
+              </label>
+            </div>
+
+            <div class="group">
+              <h3>Walls</h3>
+              <label>Wall height (mm)
+                <input type="number" id="wallHeight" required min="100" value="2400" />
+              </label>
+              <label>Wall tile width (mm)
+                <input type="number" id="wallTileW" required min="10" value="200" />
+              </label>
+              <label>Wall tile height (mm)
+                <input type="number" id="wallTileH" required min="10" value="200" />
+              </label>
+            </div>
+
+            <div class="group">
+              <h3>Door</h3>
+              <label>Door width (mm)
+                <input type="number" id="doorW" required min="500" value="800" />
+              </label>
+              <label>Door height (mm)
+                <input type="number" id="doorH" required min="1800" value="2100" />
+              </label>
+              <label>Door placed on wall:</label>
+              <select id="doorWall">
+                <option value="0">Wall A (front - width)</option>
+                <option value="1">Wall B (right - length)</option>
+                <option value="2">Wall C (back - width)</option>
+                <option value="3">Wall D (left - length)</option>
+              </select>
+            </div>
+
+            <div class="group small">
+              <label>Waste allowance (%)
+                <input type="number" id="waste" min="0" max="50" value="10" />
+              </label>
+            </div>
+
+            <div class="actions">
+              <button type="submit" id="calcBtn" class="btn primary">Calculate</button>
+              <button type="button" id="resetBtn" class="btn">Reset</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="panel results">
+          <h2>Results</h2>
+          <div id="resultsBox" class="results-box">
+            <div class="result-row"><strong>Floor tiles required:</strong> <span id="floorTiles">—</span></div>
+            <div class="result-row"><strong>Wall tiles required:</strong> <span id="wallTiles">—</span></div>
+            <div class="result-row small"><strong>Breakdown (per wall):</strong>
+              <ul id="wallBreakdown"></ul>
+            </div>
+          </div>
+
+          <h3>Visualization</h3>
+          <div class="viz-wrap">
+            <canvas id="vizCanvas" width="1000" height="700"></canvas>
+            <p class="viz-note">Tiles drawn to scale; door shown on selected wall. Partial tiles are shown as clipped tiles.</p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="app-footer">
+        <small>All dimensions in millimeters. This tool provides estimates and a simple visualization; always confirm before ordering tiles.</small>
+      </footer>
+
+    </div>
+
+    <script src="assets/js/all.js"></script>
+  </body>
+</html>
