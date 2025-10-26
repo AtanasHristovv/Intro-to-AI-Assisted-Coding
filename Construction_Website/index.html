@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SolidBuild Construction Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="logo">SB</div>
+        <div class="brand-text">
+          <h1>SolidBuild</h1>
+          <p class="tag">Construction & Renovation</p>
+        </div>
+      </div>
+
+      <nav class="top-nav" id="topNav">
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+        <ul class="nav-list" id="navList">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#promotions" class="nav-link">Promotions</a></li>
+          <li><a href="#news" class="nav-link">News</a></li>
+          <li><a href="#contacts" class="nav-link">Contacts</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <h2>Build better. Build with SolidBuild.</h2>
+        <p>Residential and commercial construction, renovation, and project management with quality and safety at the core.</p>
+        <a class="btn primary" href="#services">Our Services</a>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <p class="lead">What we offer — tailored packages for every project size.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>General Contracting</h3>
+            <p>Full project delivery from planning to handover. Licensed teams, certified subcontractors.</p>
+          </article>
+          <article class="card">
+            <h3>Renovation & Remodeling</h3>
+            <p>Interior and exterior renovations, kitchen & bathroom remodeling, and aesthetic upgrades.</p>
+          </article>
+          <article class="card">
+            <h3>Design & Engineering</h3>
+            <p>Architectural coordination, structural engineering, and permit support.</p>
+          </article>
+          <article class="card">
+            <h3>Maintenance & Repairs</h3>
+            <p>Planned maintenance, emergency repairs, and long-term service contracts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="promotions" class="section alt">
+      <div class="container">
+        <h2 class="section-title">Promotions</h2>
+        <div class="promo-grid">
+          <div class="promo">
+            <h4>Spring Renovation Offer</h4>
+            <p>10% off selected renovation packages booked before June 30.</p>
+          </div>
+          <div class="promo">
+            <h4>Free Site Survey</h4>
+            <p>Get a complimentary site inspection and budget outline for first-time customers.</p>
+          </div>
+          <div class="promo">
+            <h4>Referral Bonus</h4>
+            <p>Refer a friend — both receive a discount on next service.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="news" class="section">
+      <div class="container">
+        <h2 class="section-title">News</h2>
+        <div class="news-list">
+          <article class="news-item">
+            <h4>SolidBuild completes Oak Avenue Apartments</h4>
+            <p class="meta">Sep 12, 2025 — Completed on schedule with client praise for attention to detail.</p>
+            <p>Our team finished a 24-unit conversion project featuring sustainable materials and smart HVAC systems.</p>
+          </article>
+          <article class="news-item">
+            <h4>New sustainability initiative</h4>
+            <p class="meta">Jul 28, 2025 — Company news</p>
+            <p>We launched a new procurement policy prioritizing low-carbon materials and waste reduction.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section alt">
+      <div class="container contact-grid">
+        <div class="contact-card">
+          <h2 class="section-title">Contacts</h2>
+          <p class="lead">We're ready to discuss your project. Reach out for a free consultation.</p>
+          <ul class="contact-info">
+            <li><strong>Phone:</strong> <a href="tel:+1234567890">+1 (234) 567-890</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@solidbuild.example">info@solidbuild.example</a></li>
+            <li><strong>Address:</strong> 123 Build St, Metropolis</li>
+          </ul>
+        </div>
+
+        <form class="contact-form" action="#" onsubmit="return false;" aria-label="Contact form">
+          <label>
+            Your name
+            <input type="text" name="name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <button class="btn primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> SolidBuild Construction Services — All rights reserved.</p>
+      <p class="small">Licensed & Insured • Safety-focused • Quality guaranteed</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
